@@ -115,7 +115,7 @@ async function loadEvents() {
         const dateB = b.startDate || b.date;
         return dateA.localeCompare(dateB);
       })
-      .slice(0, 4);
+      .slice(0, 3);
 
     eventsEl.innerHTML = upcoming.length
       ? upcoming.map(event => {
